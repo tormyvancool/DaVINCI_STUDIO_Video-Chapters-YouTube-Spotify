@@ -19,7 +19,6 @@ Go to the **[Releases](../../releases)** page on the right and download the late
    %AppData%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Scripts\Utility
    ```
 2. Copy `Video Chapters YouTube-Spotify.lua` into that folder.
-3. It doesn't need to be restarted.but jsut in case you don't find it: restart DaVinci Resolve (if it is already open).
 
 ### macOS
 1. Open **Finder**, press `Cmd + Shift + G`, paste the following path, and press **Enter**:
@@ -27,11 +26,11 @@ Go to the **[Releases](../../releases)** page on the right and download the late
    ~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Utility
    ```
 2. Copy `Video Chapters YouTube-Spotify.lua` into that folder.
-3. It doesn't need to be restarted.but jsut in case you don't find it: restart DaVinci Resolve (if it is already open).
 
 ---
 
 ## How to Use
 1. Open your project and timeline in DaVinci Resolve Studio.
 2. In the top menu bar, go to:
-   **Workspace > Scripts > Video Chapters YouTube-Spotify**
+   **Workspace > Scripts > Video Chapters YouTube-Spotify** *(no restart required)*
+
