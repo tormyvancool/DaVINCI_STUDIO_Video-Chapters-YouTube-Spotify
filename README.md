@@ -40,57 +40,72 @@ Go to the **[Releases](../../releases)** page on the right and download the late
 
 <p align="center">
   <img src="Screenshots/1_Algemene.jpg" alt="Main UI Window" width="700">
-  <br>
-  <em>Main interface inside DaVinci Resolve Studio.</em>
 </p>
+
+*Main interface inside DaVinci Resolve Studio.*
+
+---
 
 <p align="center">
   <img src="Screenshots/2_Markers.jpg" alt="Marker Color Dropdown" width="700">
-  <br>
-  <em>Dropdown with the list of all available marker colors, including <b>All</b>.</em>
 </p>
+
+*Dropdown with the list of all available marker colors, including **All**.*
+
+---
 
 <p align="center">
   <img src="Screenshots/3_Prefix.jpg" alt="Line Prefix Field" width="700">
-  <br>
-  <em>If any text is entered in this field, it will be added before each timestamp (or after the chapter number, if enabled).</em>
 </p>
+
+*If any text is entered in this field, it will be added before each timestamp (or after the chapter number, if enabled).*
+
+---
 
 <p align="center">
   <img src="Screenshots/4_Prefix_voor_nummers.jpg" alt="Prefix Before Number Option" width="700">
-  <br>
-  <em>Checked by default. When checked, the prefix is placed before the chapter number; otherwise, it appears after the number.</em>
 </p>
+
+*Checked by default. When checked, the prefix is placed before the chapter number; otherwise, it appears after the number.*
+
+---
 
 <p align="center">
   <img src="Screenshots/5_Offset.jpg" alt="Numbering Offset Setting" width="700">
-  <br>
-  <em>If empty, 0, or negative, no offset is applied. With a positive number, chapter numbering starts after that many lines (see Picture 8 for an example with offset set to 2).</em>
 </p>
+
+*If empty, 0, or negative, no offset is applied. With a positive number, chapter numbering starts after that many lines (see Picture 8 for an example with offset set to 2).*
+
+---
 
 <p align="center">
   <img src="Screenshots/6_Geen_prefix.jpg" alt="No Prefix on Offset Lines Option" width="700">
-  <br>
-  <em>Checked by default. When checked, no prefix is written on unnumbered (offset) lines.</em>
 </p>
+
+*Checked by default. When checked, no prefix is written on unnumbered (offset) lines.*
+
+---
 
 <p align="center">
   <img src="Screenshots/7_Export.jpg" alt="Export Path and Filename Options" width="700">
-  <br>
-  <em>By default, the file is saved to the Desktop as <code>YouTube_Chapters.txt</code>. Click <b>Browse</b> to choose a different folder.<br>
-  You can customize the filename using <b>File name text</b> to append, prepend, or replace the default name:<br><br>
-  • <b>Append</b> <code>EN</code> → <code>YouTube_Chapters_EN.txt</code><br>
-  • <b>Prepend</b> <code>EN</code> → <code>EN_YouTube_Chapters.txt</code><br>
-  • <b>Replace name</b> with <code>EN.txt</code> → <code>EN.txt</code></em>
 </p>
+
+*By default, the file is saved to the Desktop as `YouTube_Chapters.txt`. Click **Browse** to choose a different folder. You can customize the filename using **File name text** to append, prepend, or replace the default name:*
+
+* **Append** `EN` → `YouTube_Chapters_EN.txt`
+* **Prepend** `EN` → `EN_YouTube_Chapters.txt`
+* **Replace name** with `EN.txt` → `EN.txt`
+
+---
 
 <p align="center">
   <img src="Screenshots/8_Voorbeeld.jpg" alt="Formatted Chapters Example" width="700">
-  <br>
-  <em>Example output configured with:<br>
-  • <b>Line prefix:</b> <code>Chapter</code><br>
-  • <b>Number chapters:</b> Checked<br>
-  • <b>Prefix before the number:</b> Checked<br>
-  • <b>Numbering offset:</b> <code>2</code><br>
-  • <b>No prefix on unnumbered (offset) lines:</b> Checked</em>
 </p>
+
+*Example output configured with:*
+
+* **Line prefix:** `Chapter`
+* **Number chapters:** Checked
+* **Prefix before the number:** Checked
+* **Numbering offset:** `2`
+* **No prefix on unnumbered (offset) lines:** Checked
