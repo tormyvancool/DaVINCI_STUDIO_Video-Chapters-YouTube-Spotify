@@ -1,6 +1,6 @@
-# DaVinci Resolve Studio — Video Chapters (YouTube & Spotify)
+# DaVinci Resolve Studio — Video Chapters (YouTube, Spotify, Vimeo, Dailymotion & others)
 
-Easily export timeline markers as formatted chapters for **YouTube** and **Spotify** directly from DaVinci Resolve Studio.
+Easily export timeline markers as formatted chapters for **YouTube**, **Spotify**, **Vimeo, **Dailymotion & others directly from DaVinci Resolve Studio.
 
 > **Note:** Requires **DaVinci Resolve Studio** (external scripting API is not available in the free version).
 
