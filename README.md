@@ -2,7 +2,7 @@
 
 Easily export timeline markers as formatted chapters for **YouTube**, **Spotify**, **Vimeo, **Dailymotion & others directly from DaVinci Resolve Studio.
 
-> **Note:** Requires **DaVinci Resolve Studio** (external scripting API is not available in the free version).
+> **Note:** Requires **DaVinci Resolve Studio** (external scripting API is not available in the free version due to Blackmagic's UIManager restrictions.).
 
 ---
 
