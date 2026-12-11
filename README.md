@@ -99,7 +99,7 @@ Go to the **[Releases](../../releases)** page on the right and download the late
 ---
 
 <p align="center">
-  <img src="Screenshots/8_Voorbeeld.jpg" alt="Formatted Chapters Example" width="700">
+  <img src="Screenshots/8_Voorbeeld.png" alt="Formatted Chapters Example" width="700">
 </p>
 
 *Example output configured with:*
@@ -109,3 +109,12 @@ Go to the **[Releases](../../releases)** page on the right and download the late
 * **Prefix before the number:** Checked
 * **Numbering offset:** `2`
 * **No prefix on unnumbered (offset) lines:** Checked
+
+
+
+<p align="center">
+  <img src="Screenshots/9_Echte_gevaal.png" alt="Formatted Chapters Example" width="700">
+</p>
+
+*Real case example of the above outcome*
+* **Video link:** [video description on YouTube](https://www.youtube.com/watch?v=tEX92owjWgY).
